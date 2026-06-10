@@ -1,0 +1,13 @@
+ANDROID DEVICES
+
+checking if ADB enabled which might exposed port 5555
+nmap -p 555 192.168.43.0/24
+
+if open try connecting
+.. adb connect 192.168.43.100:5555
+
+IPHONES
+ nmap -p 62078 192.168.43.0/24
+port 62078 used bu iTunes Sync
+
+
